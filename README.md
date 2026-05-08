@@ -12,7 +12,8 @@ uvicorn app.main:app --reload
 
 ## Ubuntu deploy through git + SSH
 
-Backend should be deployed as a clean git project from this `backend` directory.
+Backend should be deployed as a clean git project named `market-backend`.
+On the server, keep it in `/opt/market-backend`, not in a generic `backend` folder.
 Runtime files are intentionally ignored: `.env`, `.venv`, `data/`, SQLite DB files,
 Python caches and logs.
 
@@ -23,15 +24,17 @@ sudo apt update
 sudo apt install -y git python3 python3-venv
 sudo mkdir -p /opt/market-backend
 sudo chown "$USER":"$USER" /opt/market-backend
-git clone <repo-url> /opt/market-backend
+git clone <market-backend-repo-url> /opt/market-backend
 cd /opt/market-backend
 bash deploy/install_service.sh
 ```
 
-If you clone the whole workspace instead of a backend-only repository, run:
+If you clone the whole workspace instead of a backend-only repository, still keep
+the server folder named `market-backend`:
 
 ```bash
-cd /opt/market/backend
+git clone <workspace-repo-url> /opt/market-backend
+cd /opt/market-backend/backend
 bash deploy/install_service.sh
 ```
 
