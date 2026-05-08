@@ -1,0 +1,15 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.env
+.env.*
+!.env.example
+data
+*.db
+*.sqlite
+*.sqlite3
+tests
+deploy
+DB_SCHEMA.md
+README.md
