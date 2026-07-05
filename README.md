@@ -1,5 +1,14 @@
 # Market Backend
 
+## 📌 Project Overview
+
+This backend is part of a diploma project developed for  
+**Rybinsk Multidisciplinary College**.
+
+It works together with the WPF client application:
+
+📎 Client repository: https://github.com/Nlko973/Market
+
 ## Run locally
 
 ```bash
