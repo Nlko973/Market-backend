@@ -1,5 +1,7 @@
 # Market Backend
 
+[Русский README](README.ru.md)
+
 ## 📌 Project Overview
 
 This backend is part of a diploma project developed for  
